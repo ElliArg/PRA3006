@@ -18,5 +18,16 @@ My next step was to try and add the missing statements in each entry, however gi
 Further editing of the Wikidata pages, I finally got access to the semi protected Wikidata entries such as lion, by the end of it my query gave me 127 entries, however I believe it included countries multiple times, once with the species name and then with the subspecies which is why I will have to change the query to filter them out or find a way to group the countries and subspecies, to be determined. I also created a first html file, tested an extremely basic layout and inout some baselines.
 ### Week 4
 Careful review of how to build a SPARQL query in order to figure out how to formulate my second query, however, after looking at the Wikidata items that should have given me an answer I have for the time being deleted this part from my initial research question due to a lack of data. Choice of D3.js visualisation, possible attempt at merging two together if not, it will be the zoom map animation. Upon running my SPARQL query I realised that all of my Wikidata entry modifications had been deleted, probably because someone thought it was a bot making them, which is why I undid those deletions and added self references to those entries' taxon range maps. Continued testing of html basics.
+## Sources
+Wikidata
+https://en.wikipedia.org/wiki/Panthera
+https://en.wikipedia.org/wiki/Lion
+https://en.wikipedia.org/wiki/Tiger
+https://en.wikipedia.org/wiki/Leopard
+https://en.wikipedia.org/wiki/Jaguar
+https://en.wikipedia.org/wiki/Snow_leopard
+https://quicksounds.com/library/sounds/jaguar
+https://pixabay.com/sound-effects/search/leopard/
+https://quicksounds.com/sound/3849/snow-leopard-chuffs-with-inhale
 ## License
 This project is licensed under the MIT License.
