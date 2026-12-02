@@ -1,0 +1,36 @@
+.chart-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.chart-description {
+  font-size: 0.95rem;
+  color: #444;
+  max-width: 65ch;
+}
+
+.chart-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.key-note {
+  font-size: 0.85rem;
+  color: #555;
+}

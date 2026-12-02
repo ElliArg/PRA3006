@@ -1,17 +1,83 @@
 <!DOCTYPE html>
-<html lang="eng">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
-    <title>Panthera Genus Distribution</title>
     <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Panthera Distribution</title>
   </head>
   <body>
-    <h1>Global Distribution of Panthera</h1>
-    <p>Visualizing taxonomic and geographic distribution.</p>
-
-    <div id="chart"></div>
-
-    <script src="script.js"></script>
-    <script>console.log("Chart initialized");</script>
-</body>
+    <h1> Global <em>Panthera</em> Distribution</h1>
+    <h2>The <em>Panthera</em> Genus</h2>
+    <p><em>Panthera</em>, also known as big cats, is a genus within the Felidae Family, with five living species,
+      Lions, Tigers, Leopards, Jaguars and Snow Leopards. The genus' name does not so much refer to the 
+      animals' size, seeing as large individuals such as pumas have been left out, but rather to morphological 
+      attributes such as a modified hyoid bone and a specially adapted larynx with large vocal folds that 
+      allow the animals to roar. An exception must be made for the snow leopard who albeit having the same 
+      morphological attributes has vocal chords that are too short to permit a true roar.
+     </p>
+     <div>
+      <div>
+        <img src="lioness.jpg" alt="Lioness">
+        <h3>Lioness at Okonjima Lodge, Namibia</h3>
+        <audio src="Lionroar.wav" controls></audio>
+      </div>
+      <div>
+        <img src="tiger.jpg" alt="Tiger">
+        <h3>Tiger in Berlin Zoo, Germany</h3>
+        <audio src="tigerroar.wav" controls></audio>
+      </div>
+      <div>
+        <img src="leopard.jpg" alt="Leopard">
+        <h3>Leopard at Maasai Mara, Kenya</h3>
+        <audio src="leopardroar.mp3" controls></audio>
+      </div>
+      <div>
+        <img src="jaguar.jpg" alt="Jaguar">
+        <h3>Jaguar at the Three Brothers River, Brazil</h3>
+        <audio src="jaguarroar.mp3" controls></audio>
+      </div>
+      <div>
+        <img src="snowleopard.png" alt="Snow Leopard">
+        <h3>Snow leopard in Kibber, India</h3>
+        <audio src="snowleopardchuff.mp3" controls></audio>
+      </div>
+     </div>
+     <div>
+      <h2>What is the country distribution across <em>Panthera</em> species and Subspecies?</h2>
+      <p class="chart-description"> Bubble size shows how many countries each <em>Panthera</em> 
+      species or subspecies is recorded in, according to Wikidata. Lighter shades mark subspecies.</p>
+      <div id="panthera-bubbles"></div>
+      <div class="chart-key">
+        <span class="key-item"><span class="swatch" style="background: skyblue;"></span>Snow leopard</span>
+        <span class="key-item"><span class="swatch" style="background: forestgreen;"></span>Leopard</span>
+        <span class="key-item"><span class="swatch" style="background: gold;"></span>Lion</span>
+        <span class="key-item"><span class="swatch" style="background: darkorange;"></span>Tiger</span>
+        <span class="key-item"><span class="swatch" style="background: mediumpurple;"></span>Jaguar</span>
+        <span class="key-note">Lighter shade = subspecies</span>
+      </div>
+     </div>
+     <div>
+      <h2>About</h2>
+        <p>
+          Website made in the context of a project for the Programming in the Life Sciences practical at the Maastricht Science Programme (Maastricht University). The goal is to retrieve data from the Wikidata SPARQL endpoint, analyze the results in JavaScript, and visualise them on a webpage using D3.js and HTML.
+        </p>
+     </div>
+     <div>
+      <h2>Sources</h2>
+        <ul>
+          <li><a href="https://www.wikidata.org/">Wikidata</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Panthera">Wikipedia: <em>Panthera</em></a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Lion">Wikipedia: Lion</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Tiger">Wikipedia: Tiger</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Leopard">Wikipedia: Leopard</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Jaguar">Wikipedia: Jaguar</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Snow_leopard">Wikipedia: Snow leopard</a></li>
+          <li><a href="https://quicksounds.com/library/sounds/jaguar">QuickSounds: Jaguar sounds</a></li>
+          <li><a href="https://pixabay.com/sound-effects/search/leopard/">Pixabay: Leopard sound effects</a></li>
+          <li><a href="https://quicksounds.com/sound/3849/snow-leopard-chuffs-with-inhale">QuickSounds: Snow leopard chuffs with inhale</a></li>
+        </ul>
+     </div>
+     <script src="script.js"></script>
+  </body>
 </html>
