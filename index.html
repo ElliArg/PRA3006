@@ -64,6 +64,37 @@
         </p>
      </div>
      <div>
+      <h2>Project Log</h2>
+      <h3>Week 2</h3>
+      <p>So in order to answer this question, I need two types of data, 
+        first the geographical distribution of each of the species and 
+        second their numbers in each country, or each general area. 
+        Tried a first SPRQL query to get the county distribution, but 
+        it only came up with 27 countries and often only one species 
+        per country. Upon looking at the Wikidata entries for the 6 
+        species I realised that some had taxon range maps, showing 
+        the geographical spread but didn't have the taxon range 
+        listed, which was why it wasn't coming up in my SPRQL 
+        query. My next step was to try and add the missing 
+        statements in each entry, however given that these 
+        are highly searched entries they are partially protected 
+        from editing, which means that I have to wait until I have
+        over 50 other edits and that my account is 4 days old. 
+        I spent the 2nd session making a number of those needed
+         50 edits on subspecies of the initial species until I could 
+         edit the bigger entry, and it worked because when I rerun my
+          initial query I got 50 countries and multiple species in each,
+           still not a complete dataset but closer. I hope that the half 
+           protected status of the entries will change so that I am able 
+           to get the necessary data for the question.</p>
+      <h3>Week 3</h3>
+      <p>Further editing of the Wikidata pages, I finally got access to the semi protected Wikidata entries such as lion, by the end of it my query gave me 127 entries, however I believe it included countries multiple times, once with the species name and then with the subspecies which is why I will have to change the query to filter them out or find a way to group the countries and subspecies, to be determined. I also created a first html file, tested an extremely basic layout and inout some baselines.</p>
+      <h3>Week 4</h3>
+      <p>Careful review of how to build a SPARQL query in order to figure out how to formulate my second query, however, after looking at the Wikidata items that should have given me an answer I have for the time being deleted this part from my initial research question due to a lack of data. Choice of D3.js visualisation, possible attempt at merging two together if not, it will be the zoom map animation. Upon running my SPARQL query I realised that all of my Wikidata entry modifications had been deleted, probably because someone thought it was a bot making them, which is why I undid those deletions and added self references to those entries' taxon range maps. Continued testing of html basics.</p>
+      <h3>Week 5</h3>
+      <p>Coding of html, javascript and css. Structure of website with visual and audio representations of the species, as well as a finished bubble chart visualisation. Worked on the building of the website along with the understanding of each coding element. Started out with my html, where I made the choice not to include any interactive buttons so as to focus on understanding fully my structure, I did however want to give a bit of background information on the subject and try embedding audio and visual files in my site, which worked great. None of the ready made D3 templates fit the way my data was formatted exactly which is why I took inspiration from the code to build my bubble chart visualisation. I only managed to include a bit of css code in the time given, in order to format my chart's key.</p>
+     </div>
+     <div>
       <h2>Sources</h2>
         <ul>
           <li><a href="https://www.wikidata.org/">Wikidata</a></li>
